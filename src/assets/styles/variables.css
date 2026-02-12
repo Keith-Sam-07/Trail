@@ -1,0 +1,10 @@
+:root {
+    --primary-color: #4A90E2; /* Main brand color */
+    --secondary-color: #D9E3F0; /* Light background color */
+    --accent-color: #F5A623; /* Accent color for buttons and highlights */
+    --text-color: #333333; /* Main text color */
+    --heading-font: 'Montserrat', sans-serif; /* Font for headings */
+    --body-font: 'Roboto', sans-serif; /* Font for body text */
+    --border-radius: 8px; /* Standard border radius for buttons and cards */
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Standard box shadow */
+}
